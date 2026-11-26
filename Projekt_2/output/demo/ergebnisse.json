@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "failure_scenarios": [
+    {
+      "scenario": "Unbekannter Ladevorgang",
+      "status": "NOT_FOUND",
+      "details": "Ladevorgang existiert nicht"
+    },
+    {
+      "scenario": "Unbekannte Ladesaeule",
+      "status": "NOT_FOUND",
+      "details": "Abhaengiger Dienst: Ladesaeule existiert nicht"
+    },
+    {
+      "scenario": "Ungueltige Eingabe",
+      "status": "INVALID_ARGUMENT",
+      "details": "charge_point_id: 1..128 Zeichen, keine Rand-Leerzeichen erforderlich"
+    },
+    {
+      "scenario": "Bereits belegte Ladesaeule",
+      "status": "FAILED_PRECONDITION",
+      "details": "Abhaengiger Dienst: Ladesaeule belegt oder gesperrt"
+    },
+    {
+      "scenario": "Gesperrte Ladesaeule",
+      "status": "FAILED_PRECONDITION",
+      "details": "Abhaengiger Dienst: Ladesaeule belegt oder gesperrt"
+    },
+    {
+      "scenario": "ChargePointService beendet",
+      "status": "UNAVAILABLE",
+      "details": "Abhaengiger Dienst: failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:58758: tcp handshaker shutdown"
+    },
+    {
+      "scenario": "Tarif 2s bei internem Budget 0.5s",
+      "status": "DEADLINE_EXCEEDED",
+      "details": "Abhaengiger Dienst: Deadline Exceeded"
+    }
+  ],
+  "checks": [
+    "create/replay",
+    "streaming",
+    "recovery",
+    "tariff snapshot",
+    "pagination"
+  ],
+  "correlation_id": "gruppe09-demo"
+}

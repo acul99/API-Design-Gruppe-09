@@ -1,0 +1,96 @@
+syntax = "proto3";
+package charging.api.v1;
+
+import "google/protobuf/timestamp.proto";
+
+enum SessionStatus {
+  SESSION_STATUS_UNSPECIFIED = 0;
+  SESSION_STATUS_CHARGING = 1;
+}
+enum Availability {
+  AVAILABILITY_UNSPECIFIED = 0;
+  AVAILABILITY_AVAILABLE = 1;
+  AVAILABILITY_OCCUPIED = 2;
+  AVAILABILITY_BLOCKED = 3;
+}
+message Tariff {
+  string id = 1;
+  // Integer fixed point: 420000 micro-EUR/kWh = 0.42 EUR/kWh.
+  int64 price_micros_per_kwh = 2;
+  string currency = 3;
+  google.protobuf.Timestamp calculated_at = 4;
+}
+message ChargingSession {
+  string id = 1;
+  string charge_point_id = 2;
+  SessionStatus status = 3;
+  Tariff tariff = 4;
+  google.protobuf.Timestamp created_at = 5;
+  reserved 6;
+  reserved "driver_name";
+  // Added in the evolved contract. Empty means not supplied by older clients.
+  string customer_id = 7;
+}
+message ChargePoint {
+  string id = 1;
+  Availability availability = 2;
+  string session_id = 3;
+  int32 max_power_w = 4;
+}
+message CreateChargingSessionRequest {
+  string charge_point_id = 1;
+  // Caller-generated UUID for safe retries; resource IDs remain provider-generated.
+  string request_id = 2;
+  string customer_id = 3;
+}
+message GetChargingSessionRequest { string session_id = 1; }
+message ListChargingSessionsRequest {
+  int32 page_size = 1; // 0 -> 10, otherwise 1..100.
+  string page_token = 2;
+}
+message ListChargingSessionsResponse {
+  repeated ChargingSession sessions = 1;
+  string next_page_token = 2;
+}
+message GetSessionTariffRequest { string session_id = 1; }
+message GetChargePointRequest { string charge_point_id = 1; }
+message ReserveChargePointRequest {
+  string charge_point_id = 1;
+  string session_id = 2;
+}
+message CalculateTariffRequest { string charge_point_id = 1; }
+message SetTariffRequest { int64 price_micros_per_kwh = 1; }
+message WatchMeterValuesRequest {
+  string session_id = 1;
+  uint32 max_values = 2; // 0 -> stream until cancelled.
+  uint32 interval_ms = 3; // 0 -> 500 ms, otherwise 100..5000.
+}
+message MeterValue {
+  string session_id = 1;
+  google.protobuf.Timestamp measured_at = 2;
+  int64 energy_wh = 3;
+  int32 power_w = 4;
+  int32 temperature_millicelsius = 5;
+  uint64 sequence = 6;
+}
+service ChargingSessionService {
+  rpc CreateChargingSession(CreateChargingSessionRequest) returns (ChargingSession);
+  rpc GetChargingSession(GetChargingSessionRequest) returns (ChargingSession);
+  rpc ListChargingSessions(ListChargingSessionsRequest) returns (ListChargingSessionsResponse);
+  // Returns the price snapshot assigned at creation, not a silently changing price.
+  rpc GetSessionTariff(GetSessionTariffRequest) returns (Tariff);
+}
+service ChargePointService {
+  rpc GetChargePoint(GetChargePointRequest) returns (ChargePoint);
+  // Atomically occupies a point; repeated reservation by the same session is OK.
+  rpc ReserveChargePoint(ReserveChargePointRequest) returns (ChargePoint);
+}
+service TariffService {
+  rpc CalculateTariff(CalculateTariffRequest) returns (Tariff);
+  // Local demo administration: changes the price for future sessions only.
+  rpc SetTariff(SetTariffRequest) returns (Tariff);
+}
+service MeteringService {
+  // Synthetic live readings for a session, not a durable event log.
+  rpc WatchMeterValues(WatchMeterValuesRequest) returns (stream MeterValue);
+}

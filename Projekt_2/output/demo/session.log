@@ -1,0 +1,295 @@
+2026-11-26 18:22:16,777 [session] bereit auf 127.0.0.1:56413
+2026-11-26 18:22:18,538 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:22:18,592 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:22:18,616 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 18:22:18,870 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 18:22:18,872 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:22:18,876 [session] dependency status=NOT_FOUND detail=Ladesaeule existiert nicht
+2026-11-26 18:22:18,878 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:22:18,878 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:22:18,884 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-26 18:22:18,887 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:22:18,890 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-26 18:22:18,895 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:22:19,410 [session] dependency status=DEADLINE_EXCEEDED detail=Deadline Exceeded
+2026-11-26 18:23:29,487 [session] bereit auf 127.0.0.1:60543
+2026-11-26 18:23:30,749 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:30,754 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:30,758 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 18:23:30,982 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 18:23:30,983 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:30,985 [session] dependency status=NOT_FOUND detail=Ladesaeule existiert nicht
+2026-11-26 18:23:30,985 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:30,986 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:30,988 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-26 18:23:30,988 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:30,991 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-26 18:23:30,993 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:31,502 [session] dependency status=DEADLINE_EXCEEDED detail=Deadline Exceeded
+2026-11-26 18:23:31,604 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:32,115 [session] dependency status=DEADLINE_EXCEEDED detail=Deadline Exceeded
+2026-11-26 18:23:32,217 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:32,728 [session] dependency status=DEADLINE_EXCEEDED detail=Deadline Exceeded
+2026-11-26 18:23:32,830 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:33,012 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:33,013 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:33,014 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:33,766 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:33,767 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:33,869 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:33,870 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:33,971 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:33,972 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:34,073 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:34,074 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:34,175 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:34,176 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:34,277 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:34,278 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:34,380 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:34,381 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:34,482 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:34,483 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:34,584 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:34,585 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:34,686 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:34,687 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:34,788 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:34,790 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:34,890 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:34,891 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:34,993 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:34,994 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:35,095 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:35,096 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:35,197 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:35,198 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:35,300 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:35,301 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:35,402 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:35,403 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:35,504 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:35,505 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:35,606 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:35,607 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:35,709 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:35,710 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:35,811 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:35,813 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:35,914 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:35,915 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:36,016 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:36,017 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:36,119 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:36,120 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:36,221 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:36,222 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:36,323 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:36,324 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:36,425 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:36,426 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:36,528 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:36,529 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:36,630 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:36,631 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:36,732 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:36,733 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:36,834 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:36,835 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:36,937 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:36,938 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:37,040 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:37,041 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:37,143 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:37,144 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:37,245 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:37,246 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:37,347 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:37,348 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:37,450 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:37,451 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:37,552 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:37,553 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:37,654 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:37,655 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:37,756 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:37,757 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:37,858 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:37,860 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:37,961 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:37,962 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:38,063 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:38,064 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:38,167 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:38,168 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:38,270 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:38,270 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:38,372 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:38,373 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:38,475 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:38,476 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:38,577 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:38,578 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:38,679 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:38,680 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:38,781 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:38,782 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:38,884 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:38,886 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:38,987 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:38,988 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:39,090 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:39,091 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:39,191 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:39,192 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:39,294 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:39,295 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:39,397 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:39,397 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:39,499 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:39,500 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:39,601 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:39,602 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:39,703 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:39,704 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:23:39,805 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:23:39,806 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:60544: WSAGetOverlappedResult: Connection refused (No connection could be made because the target machine actively refused it.
+ -- 10061)
+2026-11-26 18:26:08,192 [session] bereit auf 127.0.0.1:53196
+2026-11-26 18:26:09,499 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:26:09,506 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:26:09,510 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 18:26:09,733 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 18:26:09,733 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:26:09,736 [session] dependency status=NOT_FOUND detail=Ladesaeule existiert nicht
+2026-11-26 18:26:09,737 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:26:09,737 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:26:09,739 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-26 18:26:09,740 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:26:09,740 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-26 18:26:09,742 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:26:09,857 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:53197: tcp handshaker shutdown
+2026-11-26 18:26:09,858 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:26:09,860 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:53197: tcp handshaker shutdown
+2026-11-26 18:26:10,739 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:26:11,523 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:26:12,043 [session] dependency status=DEADLINE_EXCEEDED detail=Deadline Exceeded
+2026-11-26 18:26:12,876 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:26:12,884 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:26:12,886 [session] correlation=gruppe09-demo rpc=GetSessionTariff
+2026-11-26 18:26:12,886 [session] correlation=gruppe09-demo rpc=ListChargingSessions
+2026-11-26 18:26:12,887 [session] correlation=gruppe09-demo rpc=ListChargingSessions
+2026-11-26 18:26:12,888 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 18:31:49,129 [session] bereit auf 127.0.0.1:51063
+2026-11-26 18:31:50,388 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:31:50,395 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:31:50,400 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 18:31:50,622 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 18:31:50,623 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:31:50,625 [session] dependency status=NOT_FOUND detail=Ladesaeule existiert nicht
+2026-11-26 18:31:50,626 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:31:50,627 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:31:50,628 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-26 18:31:50,630 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:31:50,631 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-26 18:31:53,706 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:31:53,830 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:51064: tcp handshaker shutdown
+2026-11-26 18:31:53,830 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:31:53,832 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:51064: tcp handshaker shutdown
+2026-11-26 18:31:54,617 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:31:58,531 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:31:59,037 [session] dependency status=DEADLINE_EXCEEDED detail=Deadline Exceeded
+2026-11-26 18:32:02,865 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:32:02,871 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:32:02,874 [session] correlation=gruppe09-demo rpc=GetSessionTariff
+2026-11-26 18:32:02,875 [session] correlation=gruppe09-demo rpc=ListChargingSessions
+2026-11-26 18:32:02,876 [session] correlation=gruppe09-demo rpc=ListChargingSessions
+2026-11-26 18:32:02,876 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 18:38:58,714 [session] bereit auf 127.0.0.1:58757
+2026-11-26 18:38:59,470 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:38:59,476 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:38:59,481 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 18:38:59,706 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 18:38:59,707 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:38:59,708 [session] dependency status=NOT_FOUND detail=Ladesaeule existiert nicht
+2026-11-26 18:38:59,709 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:38:59,709 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:38:59,711 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-26 18:38:59,712 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:38:59,713 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-26 18:38:59,904 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:39:00,017 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:58758: tcp handshaker shutdown
+2026-11-26 18:39:00,018 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:39:00,018 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:58758: tcp handshaker shutdown
+2026-11-26 18:39:00,524 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:39:00,525 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:58758: tcp handshaker shutdown
+2026-11-26 18:39:00,626 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:39:01,340 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:39:01,857 [session] dependency status=DEADLINE_EXCEEDED detail=Deadline Exceeded
+2026-11-26 18:39:02,566 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:39:02,571 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 18:39:02,573 [session] correlation=gruppe09-demo rpc=GetSessionTariff
+2026-11-26 18:39:02,574 [session] correlation=gruppe09-demo rpc=ListChargingSessions
+2026-11-26 18:39:02,574 [session] correlation=gruppe09-demo rpc=ListChargingSessions
+2026-11-26 18:39:02,575 [session] correlation=gruppe09-demo rpc=GetChargingSession

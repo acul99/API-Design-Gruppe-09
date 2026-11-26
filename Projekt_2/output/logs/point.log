@@ -1,0 +1,29 @@
+2026-11-26 18:36:49,049 [point] bereit auf 127.0.0.1:50052
+E1126 17:48:58.152900   28044 add_port.cc:83] Failed to add port to server: No address added out of total 1 resolved for '127.0.0.1:50052' (Failed to prepare server socket (bind: WSA Error (Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ -- 10048)))
+Traceback (most recent call last):
+  File "D:\Programming\API-Design-Gruppe-09\Projekt_2\server.py", line 75, in <module>
+    main()
+  File "D:\Programming\API-Design-Gruppe-09\Projekt_2\server.py", line 58, in main
+    if not server.add_insecure_port(f"127.0.0.1:{port}"):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\grpc\_server.py", line 1464, in add_insecure_port
+    return _common.validate_port_binding_result(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\grpc\_common.py", line 179, in validate_port_binding_result
+    raise RuntimeError(_ERROR_MESSAGE_PORT_BINDING_FAILED % address)
+RuntimeError: Failed to bind to address 127.0.0.1:50052; set GRPC_VERBOSITY=debug environment variable to see detailed error message.
+E1126 17:50:01.645404    7636 add_port.cc:83] Failed to add port to server: No address added out of total 1 resolved for '127.0.0.1:50052' (Failed to prepare server socket (bind: WSA Error (Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ -- 10048)))
+Traceback (most recent call last):
+  File "D:\Programming\API-Design-Gruppe-09\Projekt_2\server.py", line 75, in <module>
+    main()
+  File "D:\Programming\API-Design-Gruppe-09\Projekt_2\server.py", line 58, in main
+    if not server.add_insecure_port(f"127.0.0.1:{port}"):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\grpc\_server.py", line 1464, in add_insecure_port
+    return _common.validate_port_binding_result(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\grpc\_common.py", line 179, in validate_port_binding_result
+    raise RuntimeError(_ERROR_MESSAGE_PORT_BINDING_FAILED % address)
+RuntimeError: Failed to bind to address 127.0.0.1:50052; set GRPC_VERBOSITY=debug environment variable to see detailed error message.

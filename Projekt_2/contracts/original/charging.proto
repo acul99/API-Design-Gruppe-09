@@ -1,0 +1,23 @@
+
+syntax = "proto3";
+package charging.api.v1;
+import "google/protobuf/timestamp.proto";
+
+enum SessionStatus {
+  SESSION_STATUS_UNSPECIFIED = 0;
+  SESSION_STATUS_CHARGING = 1;
+}
+message Tariff {
+  string id = 1;
+  int64 price_micros_per_kwh = 2;
+  string currency = 3;
+  google.protobuf.Timestamp calculated_at = 4;
+}
+message ChargingSession {
+  string id = 1;
+  string charge_point_id = 2;
+  SessionStatus status = 3;
+  Tariff tariff = 4;
+  google.protobuf.Timestamp created_at = 5;
+  string driver_name = 6;
+}
