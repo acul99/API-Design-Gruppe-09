@@ -83,25 +83,74 @@ def main():
             session = sessions.CreateChargingSession(original, **options)
             replay = sessions.CreateChargingSession(original, **options)
             assert session == replay
+            print("Normalbetrieb: Create ChargingSession, Replay und Streaming")
             print(f"[OK] Create + Replay: {session.id}; Tarif {session.tariff.price_micros_per_kwh} micro-EUR/kWh")
             print("[OK] Messwerte via Server-Streaming:")
+            # Bei 11 kW entstehen etwa 3 Wh pro Sekunde. Mit 100 ms Abstand
+            # wuerden die ersten drei Werte auf jeweils 0 ganze Wh abgerundet.
             values = list(metering.WatchMeterValues(pb.WatchMeterValuesRequest(
-                session_id=session.id, max_values=3, interval_ms=100), **options))
+                session_id=session.id, max_values=3, interval_ms=1000), **options))
             assert len(values) == 3
             for value in values:
                 print(f"  #{value.sequence}: {value.energy_wh} Wh, {value.power_w} W")
 
+            def next_scenario(label, *, trigger, origin, code, reaction, impact, recovery):
+                print(f"\n--- Fehlerszenario: {label} ---", flush=True)
+                print(f"  Ausloeser: {trigger}", flush=True)
+                print(f"  Fehlerquelle: {origin}", flush=True)
+                print(f"  Erwarteter Status: Ursprung {code} -> Consumer {code}", flush=True)
+                print(f"  Consumer: RpcError abfangen; {reaction}", flush=True)
+                print(f"  Auswirkungen: {impact}", flush=True)
+                print(f"  Weiterbetrieb: {recovery}", flush=True)
+                input("Zum Starten Enter druecken ... ")
+
+            next_scenario("Unbekannter Ladevorgang",
+                          trigger="GetChargingSession mit session_id=unbekannt.",
+                          origin="Session-Service findet die Session nicht.", code="NOT_FOUND",
+                          reaction="Session-ID pruefen, kein unveraenderter Retry.",
+                          impact="Keine Folgeaufrufe und keine Zustandsaenderung.",
+                          recovery="Bekannte Sessions bleiben abrufbar; Abschlusspruefung folgt.")
             expect("Unbekannter Ladevorgang", grpc.StatusCode.NOT_FOUND,
                    sessions.GetChargingSession, pb.GetChargingSessionRequest(session_id="unbekannt"))
+            next_scenario("Unbekannte Ladesaeule",
+                          trigger="CreateChargingSession fuer CP-999.",
+                          origin="Point-Service findet die Saeule beim Reservieren nicht.", code="NOT_FOUND",
+                          reaction="Saeulen-ID korrigieren; fuer andere Eingaben neue request_id verwenden.",
+                          impact="Tarifangebot berechnet, keine Belegung und keine neue Session.",
+                          recovery="Create an vorhandenen freien Saeulen bleibt moeglich.")
             expect("Unbekannte Ladesaeule", grpc.StatusCode.NOT_FOUND,
                    sessions.CreateChargingSession, request("CP-999"))
+            next_scenario("Ungueltige Eingabe",
+                          trigger="CreateChargingSession mit leerer charge_point_id.",
+                          origin="Eingangsvalidierung im Session-Service.", code="INVALID_ARGUMENT",
+                          reaction="Eingabe korrigieren, kein unveraenderter Retry.",
+                          impact="Tariff und Point werden nicht aufgerufen; kein Zustand geaendert.",
+                          recovery="Gueltige Anfragen koennen sofort weiterverarbeitet werden.")
             expect("Ungueltige Eingabe", grpc.StatusCode.INVALID_ARGUMENT,
                    sessions.CreateChargingSession, request(""))
+            next_scenario("Bereits belegte Ladesaeule",
+                          trigger="Neuer Create fuer die bereits belegte CP-001 mit neuer request_id.",
+                          origin="Point-Service erkennt OCCUPIED fuer eine andere Session.",
+                          code="FAILED_PRECONDITION", reaction="Andere freie Saeule waehlen.",
+                          impact="Tarifangebot verworfen; bestehende Session und Belegung bleiben erhalten.",
+                          recovery="Andere freie Saeulen funktionieren; urspruenglicher Create bleibt wiederholbar.")
             expect("Bereits belegte Ladesaeule", grpc.StatusCode.FAILED_PRECONDITION,
                    sessions.CreateChargingSession, request("CP-001"))
+            next_scenario("Gesperrte Ladesaeule",
+                          trigger="CreateChargingSession fuer die gesperrte CP-006.",
+                          origin="Point-Service erkennt BLOCKED.", code="FAILED_PRECONDITION",
+                          reaction="Andere freie Saeule waehlen, keine blinden Retries.",
+                          impact="Tarifangebot verworfen; Sperre bleibt erhalten, keine neue Session.",
+                          recovery="Verfuegbare Saeulen koennen weiterhin belegt werden.")
             expect("Gesperrte Ladesaeule", grpc.StatusCode.FAILED_PRECONDITION,
                    sessions.CreateChargingSession, request("CP-006"))
 
+            next_scenario("ChargePointService beendet",
+                          trigger="Point-Prozess beenden, danach Create fuer CP-002.",
+                          origin="gRPC-Client im Session-Service; bis zur Ausfallerkennung ist auch ein Timeout moeglich.",
+                          code="UNAVAILABLE", reaction="Nach Neustart mit derselben request_id wiederholen.",
+                          impact="Tarif berechnet, keine neue Session; Point-Neustart verliert Belegungen.",
+                          recovery="Demo stellt CP-001-Belegung wieder her; danach gelingt Create fuer CP-002.")
             cluster.stop("point")
             retry_request = request("CP-002")
             wait_for_unavailable(sessions.CreateChargingSession, retry_request, **options)
@@ -114,6 +163,12 @@ def main():
             recovered = reconnect_call(sessions.CreateChargingSession, retry_request, **options)
             print(f"[OK] Nach Neustart: Create {recovered.id}; Replay mit derselben request_id")
 
+            next_scenario("Tarif 2s bei internem Budget 0.5s",
+                          trigger="Tariff um 2 s verzoegern; internes RPC-Budget 0,5 s, Consumer-Budget 4 s.",
+                          origin="Deadline des ausgehenden Tarif-RPC im Session-Service.",
+                          code="DEADLINE_EXCEEDED", reaction="Nach Reparatur dieselbe request_id wiederholen.",
+                          impact="Tarifarbeit wird abgebrochen; keine Reservierung, CP-003 bleibt frei.",
+                          recovery="Demo prueft CP-003 und erstellt nach Tarif-Neustart die Session.")
             cluster.stop("tariff")
             cluster.start("tariff", delay_seconds=2)
             slow_request = request("CP-003")

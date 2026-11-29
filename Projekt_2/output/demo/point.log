@@ -43,3 +43,72 @@
 2026-11-26 18:39:01,858 [point] correlation=gruppe09-demo rpc=GetChargePoint
 2026-11-26 18:39:02,569 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
 2026-11-26 18:39:02,572 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-26 19:21:49,021 [point] bereit auf 127.0.0.1:63178
+2026-11-26 19:21:50,979 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-26 19:21:51,212 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-26 19:21:51,215 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-26 19:21:51,217 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-26 19:21:51,737 [point] bereit auf 127.0.0.1:63178
+2026-11-26 19:21:52,017 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-26 19:21:52,018 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-26 19:21:53,280 [point] correlation=gruppe09-demo rpc=GetChargePoint
+2026-11-26 19:21:53,993 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-26 19:21:53,996 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:02:41,189 [point] bereit auf 127.0.0.1:65061
+2026-11-29 14:02:43,119 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:02:43,346 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:02:43,349 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:02:43,352 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:02:43,873 [point] bereit auf 127.0.0.1:65061
+2026-11-29 14:02:44,095 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:02:44,098 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:02:45,339 [point] correlation=gruppe09-demo rpc=GetChargePoint
+2026-11-29 14:02:46,275 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:02:46,279 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:04:32,850 [point] bereit auf 127.0.0.1:53056
+2026-11-29 14:04:34,801 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:04:35,027 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:04:35,028 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:04:35,031 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:04:35,568 [point] bereit auf 127.0.0.1:53056
+2026-11-29 14:04:35,787 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:04:35,789 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:04:37,067 [point] correlation=gruppe09-demo rpc=GetChargePoint
+2026-11-29 14:04:37,798 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:04:37,802 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:09:38,479 [point] bereit auf 127.0.0.1:60022
+2026-11-29 14:09:40,415 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:11:03,336 [point] bereit auf 127.0.0.1:56066
+2026-11-29 14:11:05,213 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:12:05,975 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:13:15,902 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:13:23,801 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:13:56,735 [point] bereit auf 127.0.0.1:56066
+2026-11-29 14:13:57,045 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:13:57,047 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:14:27,499 [point] correlation=gruppe09-demo rpc=GetChargePoint
+2026-11-29 14:14:28,198 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:14:28,202 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:37:03,889 [point] bereit auf 127.0.0.1:49347
+2026-11-29 14:37:05,759 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:38:14,970 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:38:53,268 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:38:53,560 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:38:54,346 [point] bereit auf 127.0.0.1:49347
+2026-11-29 14:38:54,605 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:38:54,606 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:38:55,784 [point] correlation=gruppe09-demo rpc=GetChargePoint
+2026-11-29 14:38:56,472 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:38:56,475 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:39:01,055 [point] bereit auf 127.0.0.1:50576
+2026-11-29 14:39:03,035 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:41:16,254 [point] bereit auf 127.0.0.1:54793
+2026-11-29 14:41:18,180 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 14:43:21,423 [point] bereit auf 127.0.0.1:49200
+2026-11-29 14:43:23,407 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 15:08:25,997 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 15:09:07,319 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 15:09:15,566 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 15:10:30,629 [point] bereit auf 127.0.0.1:49200
+2026-11-29 15:10:30,953 [point] correlation=gruppe09-demo rpc=ReserveChargePoint
+2026-11-29 15:10:30,955 [point] correlation=gruppe09-demo rpc=ReserveChargePoint

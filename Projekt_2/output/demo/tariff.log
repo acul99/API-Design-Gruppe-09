@@ -117,3 +117,87 @@
 2026-11-26 18:39:02,568 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
 2026-11-26 18:39:02,571 [tariff] correlation=gruppe09-demo rpc=SetTariff
 2026-11-26 18:39:02,572 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-26 19:21:49,566 [tariff] bereit auf 127.0.0.1:63179
+2026-11-26 19:21:50,976 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-26 19:21:51,212 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-26 19:21:51,214 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-26 19:21:51,216 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-26 19:21:51,379 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-26 19:21:51,489 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-26 19:21:52,017 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-26 19:21:52,465 [tariff] bereit auf 127.0.0.1:63179
+2026-11-26 19:21:52,777 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-26 19:21:53,680 [tariff] bereit auf 127.0.0.1:63179
+2026-11-26 19:21:53,992 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-26 19:21:53,995 [tariff] correlation=gruppe09-demo rpc=SetTariff
+2026-11-26 19:21:53,996 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:02:41,727 [tariff] bereit auf 127.0.0.1:65062
+2026-11-29 14:02:43,118 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:02:43,346 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:02:43,349 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:02:43,351 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:02:43,479 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:02:43,609 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:02:44,097 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:02:44,575 [tariff] bereit auf 127.0.0.1:65062
+2026-11-29 14:02:44,827 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:02:45,835 [tariff] bereit auf 127.0.0.1:65062
+2026-11-29 14:02:46,274 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:02:46,277 [tariff] correlation=gruppe09-demo rpc=SetTariff
+2026-11-29 14:02:46,278 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:04:33,396 [tariff] bereit auf 127.0.0.1:53057
+2026-11-29 14:04:34,798 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:04:35,026 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:04:35,028 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:04:35,031 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:04:35,145 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:04:35,271 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:04:35,789 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:04:36,263 [tariff] bereit auf 127.0.0.1:53057
+2026-11-29 14:04:36,559 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:04:37,486 [tariff] bereit auf 127.0.0.1:53057
+2026-11-29 14:04:37,797 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:04:37,799 [tariff] correlation=gruppe09-demo rpc=SetTariff
+2026-11-29 14:04:37,801 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:09:39,050 [tariff] bereit auf 127.0.0.1:60023
+2026-11-29 14:09:40,413 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:11:03,912 [tariff] bereit auf 127.0.0.1:56067
+2026-11-29 14:11:05,211 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:12:05,975 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:13:15,902 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:13:23,801 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:13:56,375 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:13:56,492 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:13:57,046 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:14:26,696 [tariff] bereit auf 127.0.0.1:56067
+2026-11-29 14:14:26,992 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:14:27,884 [tariff] bereit auf 127.0.0.1:56067
+2026-11-29 14:14:28,197 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:14:28,199 [tariff] correlation=gruppe09-demo rpc=SetTariff
+2026-11-29 14:14:28,202 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:37:04,418 [tariff] bereit auf 127.0.0.1:49348
+2026-11-29 14:37:05,757 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:38:14,969 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:38:53,267 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:38:53,559 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:38:53,977 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:38:54,109 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:38:54,606 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:38:54,946 [tariff] bereit auf 127.0.0.1:49348
+2026-11-29 14:38:55,273 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:38:56,156 [tariff] bereit auf 127.0.0.1:49348
+2026-11-29 14:38:56,470 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:38:56,474 [tariff] correlation=gruppe09-demo rpc=SetTariff
+2026-11-29 14:38:56,475 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:39:01,599 [tariff] bereit auf 127.0.0.1:50577
+2026-11-29 14:39:03,033 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:41:16,844 [tariff] bereit auf 127.0.0.1:54794
+2026-11-29 14:41:18,177 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 14:43:22,015 [tariff] bereit auf 127.0.0.1:49201
+2026-11-29 14:43:23,405 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 15:08:25,997 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 15:09:07,319 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 15:09:15,565 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 15:10:30,298 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 15:10:30,409 [tariff] correlation=gruppe09-demo rpc=CalculateTariff
+2026-11-29 15:10:30,954 [tariff] correlation=gruppe09-demo rpc=CalculateTariff

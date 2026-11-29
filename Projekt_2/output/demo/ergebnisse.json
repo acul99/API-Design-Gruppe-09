@@ -29,7 +29,7 @@
     {
       "scenario": "ChargePointService beendet",
       "status": "UNAVAILABLE",
-      "details": "Abhaengiger Dienst: failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:58758: tcp handshaker shutdown"
+      "details": "Abhaengiger Dienst: failed to connect to all addresses; last error: DEADLINE_EXCEEDED: ipv4:127.0.0.1:49347: Connection timed out"
     },
     {
       "scenario": "Tarif 2s bei internem Budget 0.5s",

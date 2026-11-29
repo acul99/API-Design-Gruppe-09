@@ -27,3 +27,49 @@ Traceback (most recent call last):
   File "C:\Python312\Lib\site-packages\grpc\_common.py", line 179, in validate_port_binding_result
     raise RuntimeError(_ERROR_MESSAGE_PORT_BINDING_FAILED % address)
 RuntimeError: Failed to bind to address 127.0.0.1:50051; set GRPC_VERBOSITY=debug environment variable to see detailed error message.
+E1126 17:53:21.087173   23044 add_port.cc:83] Failed to add port to server: No address added out of total 1 resolved for '127.0.0.1:50051' (Failed to prepare server socket (bind: WSA Error (Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ -- 10048)))
+Traceback (most recent call last):
+  File "D:\Programming\API-Design-Gruppe-09\Projekt_2\server.py", line 75, in <module>
+    main()
+  File "D:\Programming\API-Design-Gruppe-09\Projekt_2\server.py", line 58, in main
+    if not server.add_insecure_port(f"127.0.0.1:{port}"):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\grpc\_server.py", line 1464, in add_insecure_port
+    return _common.validate_port_binding_result(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\grpc\_common.py", line 179, in validate_port_binding_result
+    raise RuntimeError(_ERROR_MESSAGE_PORT_BINDING_FAILED % address)
+RuntimeError: Failed to bind to address 127.0.0.1:50051; set GRPC_VERBOSITY=debug environment variable to see detailed error message.
+E1126 17:54:46.669105   30220 add_port.cc:83] Failed to add port to server: No address added out of total 1 resolved for '127.0.0.1:50051' (Failed to prepare server socket (bind: WSA Error (Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ -- 10048)))
+Traceback (most recent call last):
+  File "D:\Programming\API-Design-Gruppe-09\Projekt_2\server.py", line 75, in <module>
+    main()
+  File "D:\Programming\API-Design-Gruppe-09\Projekt_2\server.py", line 58, in main
+    if not server.add_insecure_port(f"127.0.0.1:{port}"):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\grpc\_server.py", line 1464, in add_insecure_port
+    return _common.validate_port_binding_result(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\grpc\_common.py", line 179, in validate_port_binding_result
+    raise RuntimeError(_ERROR_MESSAGE_PORT_BINDING_FAILED % address)
+RuntimeError: Failed to bind to address 127.0.0.1:50051; set GRPC_VERBOSITY=debug environment variable to see detailed error message.
+2026-11-26 18:57:06,246 [session] bereit auf 127.0.0.1:50051
+2026-11-26 18:57:51,411 [session] correlation=a001eb88-f3bd-42d3-b689-c1d70aa7a194 rpc=CreateChargingSession
+2026-11-26 18:58:02,197 [session] correlation=8feb6211-63e2-480c-b7d1-fcb0e5fc4eaf rpc=CreateChargingSession
+2026-11-26 18:58:02,200 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-26 18:58:07,825 [session] correlation=308f7e03-5959-411d-99dc-3f2972e9dd01 rpc=CreateChargingSession
+2026-11-26 19:17:39,699 [session] correlation=vortrag-09 rpc=CreateChargingSession
+2026-11-26 19:17:39,701 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-26 19:18:15,213 [session] correlation=vortrag-09 rpc=CreateChargingSession
+2026-11-26 19:19:21,468 [session] correlation=a5b1f914-db24-421b-91ac-ecd2ccfc6426 rpc=GetChargingSession
+2026-11-26 19:19:47,484 [session] correlation=c3f6dc77-f82b-402b-8360-9ab1314559e4 rpc=GetSessionTariff
+2026-11-26 19:20:30,495 [session] correlation=5431edef-4fff-4e57-9f6a-38b0bbaad84f rpc=GetChargingSession
+2026-11-29 15:11:14,909 [session] bereit auf 127.0.0.1:50051
+2026-11-29 15:11:53,317 [session] correlation=vortrag-09 rpc=CreateChargingSession
+2026-11-29 15:13:43,359 [session] correlation=4e51ffe4-1c8d-4384-98f3-663eeb3dcf02 rpc=GetChargingSession
+2026-11-29 15:14:30,332 [session] correlation=b527a084-7800-4ebe-abcb-fe6e93413011 rpc=GetChargingSession
+2026-11-29 15:16:07,449 [session] correlation=vortrag-09 rpc=CreateChargingSession
+2026-11-29 15:16:07,450 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-29 15:16:11,152 [session] correlation=vortrag-09 rpc=CreateChargingSession

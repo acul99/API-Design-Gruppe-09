@@ -27,3 +27,33 @@ Traceback (most recent call last):
   File "C:\Python312\Lib\site-packages\grpc\_common.py", line 179, in validate_port_binding_result
     raise RuntimeError(_ERROR_MESSAGE_PORT_BINDING_FAILED % address)
 RuntimeError: Failed to bind to address 127.0.0.1:50052; set GRPC_VERBOSITY=debug environment variable to see detailed error message.
+E1126 17:53:20.652087   28268 add_port.cc:83] Failed to add port to server: No address added out of total 1 resolved for '127.0.0.1:50052' (Failed to prepare server socket (bind: WSA Error (Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ -- 10048)))
+Traceback (most recent call last):
+  File "D:\Programming\API-Design-Gruppe-09\Projekt_2\server.py", line 75, in <module>
+    main()
+  File "D:\Programming\API-Design-Gruppe-09\Projekt_2\server.py", line 58, in main
+    if not server.add_insecure_port(f"127.0.0.1:{port}"):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\grpc\_server.py", line 1464, in add_insecure_port
+    return _common.validate_port_binding_result(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\grpc\_common.py", line 179, in validate_port_binding_result
+    raise RuntimeError(_ERROR_MESSAGE_PORT_BINDING_FAILED % address)
+RuntimeError: Failed to bind to address 127.0.0.1:50052; set GRPC_VERBOSITY=debug environment variable to see detailed error message.
+2026-11-26 18:54:45,870 [point] bereit auf 127.0.0.1:50052
+2026-11-26 18:57:05,209 [point] bereit auf 127.0.0.1:50052
+2026-11-26 18:57:51,417 [point] correlation=a001eb88-f3bd-42d3-b689-c1d70aa7a194 rpc=ReserveChargePoint
+2026-11-26 18:58:02,199 [point] correlation=8feb6211-63e2-480c-b7d1-fcb0e5fc4eaf rpc=ReserveChargePoint
+2026-11-26 18:58:07,827 [point] correlation=308f7e03-5959-411d-99dc-3f2972e9dd01 rpc=ReserveChargePoint
+2026-11-26 19:17:39,701 [point] correlation=vortrag-09 rpc=ReserveChargePoint
+2026-11-26 19:18:15,214 [point] correlation=vortrag-09 rpc=ReserveChargePoint
+2026-11-26 20:02:21,120 [point] correlation=14ac47e5-3314-4a5a-b159-8f2e6a850ae6 rpc=GetChargePoint
+2026-11-26 20:02:25,643 [point] correlation=ee7dbc72-a6ae-45c9-bf8e-17cb907890d6 rpc=GetChargePoint
+2026-11-26 20:02:27,052 [point] correlation=9df9d040-9e01-4736-90e6-882533206ea4 rpc=GetChargePoint
+2026-11-26 20:02:28,644 [point] correlation=7dff039a-041c-4702-8fd6-df6739ce162b rpc=GetChargePoint
+2026-11-26 20:02:31,927 [point] correlation=8d3328f9-936b-4f9d-9895-19ce966b5f52 rpc=GetChargePoint
+2026-11-29 15:11:13,723 [point] bereit auf 127.0.0.1:50052
+2026-11-29 15:11:53,321 [point] correlation=vortrag-09 rpc=ReserveChargePoint
+2026-11-29 15:16:07,450 [point] correlation=vortrag-09 rpc=ReserveChargePoint
+2026-11-29 15:16:11,153 [point] correlation=vortrag-09 rpc=ReserveChargePoint

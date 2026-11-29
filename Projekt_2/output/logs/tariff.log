@@ -27,3 +27,41 @@ Traceback (most recent call last):
   File "C:\Python312\Lib\site-packages\grpc\_common.py", line 179, in validate_port_binding_result
     raise RuntimeError(_ERROR_MESSAGE_PORT_BINDING_FAILED % address)
 RuntimeError: Failed to bind to address 127.0.0.1:50053; set GRPC_VERBOSITY=debug environment variable to see detailed error message.
+E1126 17:53:20.851282   14216 add_port.cc:83] Failed to add port to server: No address added out of total 1 resolved for '127.0.0.1:50053' (Failed to prepare server socket (bind: WSA Error (Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ -- 10048)))
+Traceback (most recent call last):
+  File "D:\Programming\API-Design-Gruppe-09\Projekt_2\server.py", line 75, in <module>
+    main()
+  File "D:\Programming\API-Design-Gruppe-09\Projekt_2\server.py", line 58, in main
+    if not server.add_insecure_port(f"127.0.0.1:{port}"):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\grpc\_server.py", line 1464, in add_insecure_port
+    return _common.validate_port_binding_result(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\grpc\_common.py", line 179, in validate_port_binding_result
+    raise RuntimeError(_ERROR_MESSAGE_PORT_BINDING_FAILED % address)
+RuntimeError: Failed to bind to address 127.0.0.1:50053; set GRPC_VERBOSITY=debug environment variable to see detailed error message.
+E1126 17:54:46.460039   18328 add_port.cc:83] Failed to add port to server: No address added out of total 1 resolved for '127.0.0.1:50053' (Failed to prepare server socket (bind: WSA Error (Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ -- 10048)))
+Traceback (most recent call last):
+  File "D:\Programming\API-Design-Gruppe-09\Projekt_2\server.py", line 75, in <module>
+    main()
+  File "D:\Programming\API-Design-Gruppe-09\Projekt_2\server.py", line 58, in main
+    if not server.add_insecure_port(f"127.0.0.1:{port}"):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\grpc\_server.py", line 1464, in add_insecure_port
+    return _common.validate_port_binding_result(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\grpc\_common.py", line 179, in validate_port_binding_result
+    raise RuntimeError(_ERROR_MESSAGE_PORT_BINDING_FAILED % address)
+RuntimeError: Failed to bind to address 127.0.0.1:50053; set GRPC_VERBOSITY=debug environment variable to see detailed error message.
+2026-11-26 18:57:05,739 [tariff] bereit auf 127.0.0.1:50053
+2026-11-26 18:57:51,414 [tariff] correlation=a001eb88-f3bd-42d3-b689-c1d70aa7a194 rpc=CalculateTariff
+2026-11-26 18:58:02,198 [tariff] correlation=8feb6211-63e2-480c-b7d1-fcb0e5fc4eaf rpc=CalculateTariff
+2026-11-26 18:58:07,826 [tariff] correlation=308f7e03-5959-411d-99dc-3f2972e9dd01 rpc=CalculateTariff
+2026-11-26 19:17:39,700 [tariff] correlation=vortrag-09 rpc=CalculateTariff
+2026-11-26 19:18:15,213 [tariff] correlation=vortrag-09 rpc=CalculateTariff
+2026-11-29 15:11:14,316 [tariff] bereit auf 127.0.0.1:50053
+2026-11-29 15:11:53,319 [tariff] correlation=vortrag-09 rpc=CalculateTariff
+2026-11-29 15:16:07,449 [tariff] correlation=vortrag-09 rpc=CalculateTariff
+2026-11-29 15:16:11,152 [tariff] correlation=vortrag-09 rpc=CalculateTariff

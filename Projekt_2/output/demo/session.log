@@ -293,3 +293,154 @@
 2026-11-26 18:39:02,574 [session] correlation=gruppe09-demo rpc=ListChargingSessions
 2026-11-26 18:39:02,574 [session] correlation=gruppe09-demo rpc=ListChargingSessions
 2026-11-26 18:39:02,575 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 19:21:50,097 [session] bereit auf 127.0.0.1:63177
+2026-11-26 19:21:50,974 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 19:21:50,979 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 19:21:50,985 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 19:21:51,210 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-26 19:21:51,211 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 19:21:51,213 [session] dependency status=NOT_FOUND detail=Ladesaeule existiert nicht
+2026-11-26 19:21:51,213 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 19:21:51,214 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 19:21:51,215 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-26 19:21:51,216 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 19:21:51,217 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-26 19:21:51,379 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 19:21:51,488 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:63178: tcp handshaker shutdown
+2026-11-26 19:21:51,489 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 19:21:51,490 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:63178: tcp handshaker shutdown
+2026-11-26 19:21:52,017 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 19:21:52,775 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 19:21:53,278 [session] dependency status=DEADLINE_EXCEEDED detail=Deadline Exceeded
+2026-11-26 19:21:53,990 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 19:21:53,995 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-26 19:21:53,997 [session] correlation=gruppe09-demo rpc=GetSessionTariff
+2026-11-26 19:21:53,998 [session] correlation=gruppe09-demo rpc=ListChargingSessions
+2026-11-26 19:21:54,011 [session] correlation=gruppe09-demo rpc=ListChargingSessions
+2026-11-26 19:21:54,012 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:02:42,305 [session] bereit auf 127.0.0.1:65060
+2026-11-29 14:02:43,116 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:02:43,121 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:02:43,124 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:02:43,345 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:02:43,345 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:02:43,347 [session] dependency status=NOT_FOUND detail=Ladesaeule existiert nicht
+2026-11-29 14:02:43,348 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:02:43,349 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:02:43,349 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-29 14:02:43,351 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:02:43,352 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-29 14:02:43,478 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:02:43,608 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:65061: tcp handshaker shutdown
+2026-11-29 14:02:43,609 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:02:43,609 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:65061: tcp handshaker shutdown
+2026-11-29 14:02:44,096 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:02:44,825 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:02:45,338 [session] dependency status=DEADLINE_EXCEEDED detail=Deadline Exceeded
+2026-11-29 14:02:46,273 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:02:46,278 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:02:46,279 [session] correlation=gruppe09-demo rpc=GetSessionTariff
+2026-11-29 14:04:33,969 [session] bereit auf 127.0.0.1:53055
+2026-11-29 14:04:34,795 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:04:34,802 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:04:34,805 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:04:35,025 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:04:35,025 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:04:35,027 [session] dependency status=NOT_FOUND detail=Ladesaeule existiert nicht
+2026-11-29 14:04:35,027 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:04:35,028 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:04:35,028 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-29 14:04:35,029 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:04:35,031 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-29 14:04:35,145 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:04:35,270 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: DEADLINE_EXCEEDED: ipv4:127.0.0.1:53056: Connection timed out
+2026-11-29 14:04:35,271 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:04:35,272 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: DEADLINE_EXCEEDED: ipv4:127.0.0.1:53056: Connection timed out
+2026-11-29 14:04:35,788 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:04:36,557 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:04:37,067 [session] dependency status=DEADLINE_EXCEEDED detail=Deadline Exceeded
+2026-11-29 14:04:37,795 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:04:37,801 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:04:37,803 [session] correlation=gruppe09-demo rpc=GetSessionTariff
+2026-11-29 14:04:37,803 [session] correlation=gruppe09-demo rpc=ListChargingSessions
+2026-11-29 14:04:37,811 [session] correlation=gruppe09-demo rpc=ListChargingSessions
+2026-11-29 14:04:37,812 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:09:39,580 [session] bereit auf 127.0.0.1:60021
+2026-11-29 14:09:40,411 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:09:40,416 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:09:40,419 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:11:04,391 [session] bereit auf 127.0.0.1:56065
+2026-11-29 14:11:05,209 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:11:05,214 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:11:05,218 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:11:43,823 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:12:05,974 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:12:05,975 [session] dependency status=NOT_FOUND detail=Ladesaeule existiert nicht
+2026-11-29 14:12:47,384 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:13:15,901 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:13:15,903 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-29 14:13:23,800 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:13:23,802 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-29 14:13:56,375 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:13:56,486 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:56066: tcp handshaker shutdown
+2026-11-29 14:13:56,491 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:13:56,492 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:56066: tcp handshaker shutdown
+2026-11-29 14:13:57,045 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:14:26,990 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:14:27,498 [session] dependency status=DEADLINE_EXCEEDED detail=Deadline Exceeded
+2026-11-29 14:14:28,195 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:14:28,201 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:14:28,203 [session] correlation=gruppe09-demo rpc=GetSessionTariff
+2026-11-29 14:14:28,204 [session] correlation=gruppe09-demo rpc=ListChargingSessions
+2026-11-29 14:14:28,204 [session] correlation=gruppe09-demo rpc=ListChargingSessions
+2026-11-29 14:14:28,204 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:37:04,930 [session] bereit auf 127.0.0.1:49346
+2026-11-29 14:37:05,755 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:37:05,760 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:37:05,764 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:37:39,218 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:38:14,967 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:38:14,970 [session] dependency status=NOT_FOUND detail=Ladesaeule existiert nicht
+2026-11-29 14:38:52,707 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:38:53,267 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:38:53,268 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-29 14:38:53,559 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:38:53,560 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-29 14:38:53,976 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:38:54,108 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: DEADLINE_EXCEEDED: ipv4:127.0.0.1:49347: Connection timed out
+2026-11-29 14:38:54,109 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:38:54,110 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: DEADLINE_EXCEEDED: ipv4:127.0.0.1:49347: Connection timed out
+2026-11-29 14:38:54,606 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:38:55,270 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:38:55,783 [session] dependency status=DEADLINE_EXCEEDED detail=Deadline Exceeded
+2026-11-29 14:38:56,469 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:38:56,474 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:38:56,476 [session] correlation=gruppe09-demo rpc=GetSessionTariff
+2026-11-29 14:38:56,477 [session] correlation=gruppe09-demo rpc=ListChargingSessions
+2026-11-29 14:38:56,477 [session] correlation=gruppe09-demo rpc=ListChargingSessions
+2026-11-29 14:38:56,478 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:39:02,160 [session] bereit auf 127.0.0.1:50575
+2026-11-29 14:39:03,031 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:39:03,036 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:39:03,039 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:41:17,369 [session] bereit auf 127.0.0.1:54792
+2026-11-29 14:41:18,175 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:41:18,181 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:41:18,184 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:43:22,590 [session] bereit auf 127.0.0.1:49199
+2026-11-29 14:43:23,403 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:43:23,409 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 14:43:23,412 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 14:44:59,327 [session] correlation=gruppe09-demo rpc=GetChargingSession
+2026-11-29 15:08:25,996 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 15:08:25,999 [session] dependency status=NOT_FOUND detail=Ladesaeule existiert nicht
+2026-11-29 15:08:40,513 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 15:09:07,318 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 15:09:07,320 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-29 15:09:15,565 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 15:09:15,566 [session] dependency status=FAILED_PRECONDITION detail=Ladesaeule belegt oder gesperrt
+2026-11-29 15:10:30,298 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 15:10:30,407 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:49200: tcp handshaker shutdown
+2026-11-29 15:10:30,409 [session] correlation=gruppe09-demo rpc=CreateChargingSession
+2026-11-29 15:10:30,409 [session] dependency status=UNAVAILABLE detail=failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:49200: tcp handshaker shutdown
+2026-11-29 15:10:30,954 [session] correlation=gruppe09-demo rpc=CreateChargingSession
